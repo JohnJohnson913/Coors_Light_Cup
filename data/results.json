@@ -1,32 +1,12 @@
 {
-  "intro": "Yearly Victors.",
+  "intro": "Winners from previous years.",
   "table": {
-    "columns": [
-      "Year",
-      "Winning Captain",
-      "Final Score"
-    ],
+    "columns": ["Year", "Winning Captain", "Final Score"],
     "rows": [
-      [
-        "2026",
-        "Hoffman",
-        "10 - 6"
-      ],
-      [
-        "2025",
-        "Burr",
-        "9 - 6"
-      ],
-      [
-        "2024",
-        "Hoffman",
-        "10 - 6"
-      ],
-      [
-        "2023",
-        "Tie",
-        "Tie"
-      ]
+      ["2026", "Hoffman", "10 - 6"],
+      ["2025", "Burr", "9 - 6"],
+      ["2024", "Hoffman", "10 - 6"],
+      ["2023", "Tie", "Tie"]
     ]
   },
   "note": ""

@@ -12,3 +12,10 @@ Card pages (food, lodging, contact): add cards like
 Keep CLC_Logo.png and CLC.png in the same folder (already in your repo).
 Note: opening the files directly from your computer won't load the data files.
 View it on GitHub Pages, or run:  python3 -m http.server  and open localhost:8000
+
+SECRET PHOTOS
+Configured in data/secrets.json. Put the image files in the same folder as index.html.
+ - DougCat.png ........ tap the (c) symbol in the footer 3 times quickly
+ - LostBet.png ........ click the "Food allergies?" link on the Food page
+Change the image name, caption, or tap count in secrets.json.
+The Food page link is set in data/food.json ("links"); its "secret" must match an "id" in secrets.json.
