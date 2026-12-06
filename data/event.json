@@ -6,12 +6,4 @@
   "course": "",
   "address": "",
   "welcome": "Welcome to the official Coors Light Cup website. Use the menu to find the schedule, lodging, teams and standings, handicaps, past results, costs, and contact info."
-<iframe
-  src="YOUR_WEB_APP_EXEC_URL"
-  title="RSVP & Contact Form"
-  width="100%"
-  height="680"
-  style="border: 0; max-width: 640px; display: block; margin: 0 auto;"
-  loading="lazy">
-</iframe>
 }
