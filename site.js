@@ -77,6 +77,47 @@ async function renderHome(event) {
   f.innerHTML = facts.map(([k, v]) => `<div class="fact"><small>${k}</small><strong>${esc(v)}</strong></div>`).join("");
   const w = document.getElementById("welcome");
   if (w) w.textContent = event.welcome || "";
+  renderCalendar(event);
+}
+
+/* ---------- Add to Calendar ----------
+   Shows two buttons on the home page once data/event.json has a startDate
+   (format YYYY-MM-DD). endDate is optional (defaults to a one-day event). */
+function renderCalendar(event) {
+  const el = document.getElementById("calendar");
+  const isDate = s => /^\d{4}-\d{2}-\d{2}$/.test(s || "");
+  if (!el || !isDate(event.startDate)) return;
+  const endDate = isDate(event.endDate) ? event.endDate : event.startDate;
+  const compact = s => s.replace(/-/g, "");
+  const nextDay = s => {                      // all-day events end the day AFTER the last day
+    const [y, m, d] = s.split("-").map(Number);
+    return new Date(Date.UTC(y, m - 1, d + 1)).toISOString().slice(0, 10);
+  };
+  const start = compact(event.startDate), end = compact(nextDay(endDate));
+  const place = event.address || [event.course, event.location].filter(v => v && v !== "TBD").join(", ");
+  const details = event.calendarNote || (event.tagline + " - " + location.origin + location.pathname.replace(/[^/]*$/, ""));
+
+  const gcal = "https://calendar.google.com/calendar/render?" + new URLSearchParams({
+    action: "TEMPLATE", text: event.name, dates: start + "/" + end, details, location: place
+  });
+
+  const ics = s => String(s).replace(/\\/g, "\\\\").replace(/[;,]/g, m => "\\" + m).replace(/\n/g, "\\n");
+  const stamp = new Date().toISOString().replace(/[-:]|\.\d{3}/g, "");
+  const icsText = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Coors Light Cup//EN", "CALSCALE:GREGORIAN", "BEGIN:VEVENT",
+    "UID:" + start + "-coors-light-cup@" + location.hostname, "DTSTAMP:" + stamp,
+    "DTSTART;VALUE=DATE:" + start, "DTEND;VALUE=DATE:" + end,
+    "SUMMARY:" + ics(event.name), place ? "LOCATION:" + ics(place) : "", "DESCRIPTION:" + ics(details),
+    "END:VEVENT", "END:VCALENDAR"].filter(Boolean).join("\r\n");
+
+  el.innerHTML = `<a class="btn alt" href="${esc(gcal)}" target="_blank" rel="noopener">Add to Google Calendar</a>
+                  <a class="btn alt" href="#" id="ics-link">Apple / Outlook (.ics)</a>`;
+  document.getElementById("ics-link").addEventListener("click", e => {
+    e.preventDefault();
+    const url = URL.createObjectURL(new Blob([icsText], { type: "text/calendar" }));
+    const a = Object.assign(document.createElement("a"), { href: url, download: "Coors-Light-Cup.ics" });
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
 }
 
 /* ---------- Secret photos (easter eggs) ----------

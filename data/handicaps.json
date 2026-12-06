@@ -1,5 +1,5 @@
 {
-  "intro": "Coming Soon.",
+  "intro": "Current player handicaps.",
   "table": {
     "columns": ["Player", "Handicap"],
     "rows": []

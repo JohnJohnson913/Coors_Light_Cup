@@ -2,7 +2,10 @@
   "name": "Coors Light Cup",
   "tagline": "Golf • Friends • Beer • Tradition",
   "date": "TBD",
+  "startDate": "",
+  "endDate": "",
   "location": "TBD",
   "course": "",
+  "address": "",
   "welcome": "Welcome to the official Coors Light Cup website. Use the menu to find the schedule, lodging, teams and standings, handicaps, past results, costs, and contact info."
 }

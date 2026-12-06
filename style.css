@@ -86,3 +86,10 @@ tr:nth-child(even) td{background:#f8fafc}
 .link-row{margin-bottom:16px}
 .link-row a{display:inline-block;padding:10px 16px;background:var(--card);border:1px solid var(--silver);border-radius:8px;font-weight:600;text-decoration:none}
 .link-row a:hover{background:var(--navy);color:#fff}
+
+/* ---------- Add to calendar buttons ---------- */
+.cal{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.cal:empty{display:none}
+.cal .btn{margin-top:0}
+.btn.alt{background:transparent;color:#fff;border:2px solid var(--silver);padding:10px 20px}
+.btn.alt:hover{background:rgba(255,255,255,.15)}

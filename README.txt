@@ -16,6 +16,11 @@ View it on GitHub Pages, or run:  python3 -m http.server  and open localhost:800
 SECRET PHOTOS
 Configured in data/secrets.json. Put the image files in the same folder as index.html.
  - DougCat.png ........ tap the (c) symbol in the footer 3 times quickly
- - LostBet.png ........ click the "Food allergies?" link on the Food page
+ - LostBet.jpg ........ click the "Food allergies?" link on the Food page
 Change the image name, caption, or tap count in secrets.json.
 The Food page link is set in data/food.json ("links"); its "secret" must match an "id" in secrets.json.
+
+ADD TO CALENDAR
+In data/event.json set "startDate" (and "endDate" for multi-day) as YYYY-MM-DD, e.g. "2027-06-11" and "2027-06-13".
+The two calendar buttons appear on the home page once startDate is filled in. "date" is the text people see (e.g. "June 11-13, 2027").
+Optional: "address" (used for the calendar location) and "calendarNote" (text in the calendar entry).
