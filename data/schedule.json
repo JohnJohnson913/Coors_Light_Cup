@@ -1,0 +1,8 @@
+{
+  "intro": "Tournament schedule. Update the rows below each year.",
+  "table": {
+    "columns": ["Day", "Time", "Event", "Location"],
+    "rows": []
+  },
+  "note": ""
+}

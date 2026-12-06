@@ -1,0 +1,8 @@
+{
+  "intro": "Team rosters and current standings.",
+  "table": {
+    "columns": ["Rank", "Team", "Players", "Points"],
+    "rows": []
+  },
+  "note": ""
+}

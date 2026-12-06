@@ -1,0 +1,8 @@
+{
+  "intro": "Winners from previous years.",
+  "table": {
+    "columns": ["Year", "Winning Team", "Individual Champion", "Location"],
+    "rows": []
+  },
+  "note": ""
+}
