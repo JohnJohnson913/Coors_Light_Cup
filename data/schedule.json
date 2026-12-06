@@ -1,8 +1,7 @@
 {
+  "intro": "Coming Soon.",
   "intro": "Tournament schedule. Update the rows below each year.",
   "table": {
-    "columns": ["October 4-6 2027"]
+    "columns": ["Day", "Time", "Event", "Location"],
     "rows": []
-  },
-  "note": ""
 }
