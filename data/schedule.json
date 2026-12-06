@@ -1,6 +1,6 @@
 {
   "intro": "Coming Soon.",
-  "intro": "Tournament schedule. Update the rows below each year.",
+  "intro": "Tournament schedule. TBD",
   "table": {
     "columns": ["Day", "Time", "Event", "Location"],
     "rows": []
