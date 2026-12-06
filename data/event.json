@@ -1,11 +1,11 @@
 {
   "name": "Coors Light Cup",
   "tagline": "Golf • Friends • Beer • Tradition",
-  "date": "TBD",
-  "startDate": "",
-  "endDate": "",
-  "location": "TBD",
-  "course": "",
+  "date": "October 4-6, 2027",
+  "startDate": "2027-10-04",
+  "endDate": "2027-10-06",
+  "location": "Camdenton, MO",
+  "course": "Old Kinderhook",
   "address": "",
   "welcome": "Welcome to the official Coors Light Cup website. Use the menu to find the schedule, lodging, teams and standings, handicaps, past results, costs, and contact info."
 }
