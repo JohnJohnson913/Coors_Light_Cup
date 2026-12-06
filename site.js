@@ -125,6 +125,8 @@ function renderCalendar(event) {
    and one or more triggers:
      {"type":"taps","target":"logo","count":5}       tap the header logo 5 times quickly
      {"type":"taps","target":"copyright","count":5}  tap the footer (c) symbol 5 times
+     {"type":"taps","target":"hero-c-coors","count":1}  tap the C in "Coors" on the home page
+     {"type":"taps","target":"hero-c-cup","count":1}    tap the C in "Cup" on the home page
      {"type":"typed","word":"bet"}                   type a word on a keyboard */
 function showSecret(s) {
   const old = document.querySelector(".secret-overlay");
@@ -162,7 +164,7 @@ async function setupSecrets() {
     if (t.type === "typed") { typedTriggers.push({ word: String(t.word).toLowerCase(), secret: s }); return; }
     if (t.type !== "taps") return;
     const isLogo = t.target === "logo";
-    const el = isLogo ? document.querySelector(".brand img") : document.getElementById("copyright");
+    const el = isLogo ? document.querySelector(".brand img") : document.getElementById(t.target === "copyright" ? "copyright" : t.target);
     if (!el) return;
     let n = 0, timer;
     el.addEventListener("click", ev => {

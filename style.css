@@ -93,3 +93,6 @@ tr:nth-child(even) td{background:#f8fafc}
 .cal .btn{margin-top:0}
 .btn.alt{background:transparent;color:#fff;border:2px solid var(--silver);padding:10px 20px}
 .btn.alt:hover{background:rgba(255,255,255,.15)}
+
+/* ---------- Hidden tap targets (no visible styling on purpose) ---------- */
+.hidden-hit{cursor:inherit;-webkit-tap-highlight-color:transparent}
