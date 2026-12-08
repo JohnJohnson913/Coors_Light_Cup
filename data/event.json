@@ -1,9 +1,15 @@
 {
   "name": "Coors Light Cup",
-  "tagline": "Golf • Friends • Beer • Tradition",
+  "tagline": "Golf \u2022 Friends \u2022 Beer \u2022 Tradition",
   "date": "October 4-6, 2027",
   "location": "Old Kinderhook, Camdenton MO",
   "course": "",
   "address": "",
-  "welcome": "Welcome to the official Coors Light Cup website. Use the menu to find the schedule, lodging, teams and standings, handicaps, past results, costs, and contact info."
+  "welcome": "Welcome to the official Coors Light Cup website. Use the menu to find the schedule, lodging, teams and standings, handicaps, past results, costs, and contact info.",
+  "draft": {
+    "title": "Team Draft",
+    "date": "September 30, 2027",
+    "time": "5:30 PM",
+    "location": "Jerry's Bait Shop"
+  }
 }
