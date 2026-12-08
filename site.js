@@ -78,6 +78,13 @@ async function renderHome(event) {
   const w = document.getElementById("welcome");
   if (w) w.textContent = event.welcome || "";
   renderCalendar(event);
+  const dr = document.getElementById("draft"), d = event.draft;
+  if (dr && d && (d.date || d.time || d.location)) {
+    const items = [["Date", d.date], ["Time", d.time], ["Location", d.location]].filter(x => x[1]);
+    dr.innerHTML = `<h3>${esc(d.title || "Team Draft")}</h3><div class="facts">` +
+      items.map(([k, v]) => `<div class="fact"><small>${k}</small><strong>${esc(v)}</strong></div>`).join("") + `</div>`;
+    dr.hidden = false;
+  }
 }
 
 /* ---------- Add to Calendar ----------

@@ -1,0 +1,8 @@
+{
+  "intro": "TBD.",
+  "table": {
+    "columns": ["Rank", "Team", "Players", "Points"],
+    "rows": []
+  },
+  "note": ""
+}

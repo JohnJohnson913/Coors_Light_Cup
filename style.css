@@ -96,3 +96,13 @@ tr:nth-child(even) td{background:#f8fafc}
 
 /* ---------- Hidden tap targets (no visible styling on purpose) ---------- */
 .hidden-hit{cursor:inherit;-webkit-tap-highlight-color:transparent}
+
+/* ---------- Team draft card (home page) ---------- */
+.draft{text-align:center}
+.draft .facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.draft .fact{background:#f1f4f8;border:1px solid var(--silver);color:var(--navy)}
+.draft .fact small{color:#5b6773}
+
+/* ---------- "Coming Soon" badges (delete the <span class="soon"> in index.html to remove) ---------- */
+.soon{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;background:#e8edf3;color:#5b6773;font-size:.7rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;vertical-align:middle}
+.btn .soon{background:rgba(0,0,0,.18);color:inherit}
