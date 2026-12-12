@@ -1,7 +1,8 @@
 {
-  "intro": "Coming Soon.",
   "intro": "Tournament schedule. TBD",
   "table": {
     "columns": ["Day", "Time", "Event", "Location"],
     "rows": []
+  },
+  "note": ""
 }
